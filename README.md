@@ -12,16 +12,16 @@ I build useful software products, developer tools, and web experiences — from 
 
 | Project | What it is |
 | --- | --- |
-| [Project Hub](https://github.com/0053ishav/project-hub) | A centralized workspace for discovering and managing projects, with GitHub integration and PHMS-powered documentation. |
+| [Project Hub](https://github.com/0053ishav/project-hub) | A shipped project workspace for discovering and managing repositories, with GitHub integration and PHMS-powered documentation. |
 | [PHMS](https://github.com/0053ishav/phms) | An open, Git-friendly standard for structured project documentation using Markdown and YAML. |
-| [TruckDesk](https://github.com/0053ishav/TruckDesk) | A product-focused software project. |
-| [ClashOne](https://github.com/0053ishav/ClashOneApp) | An application in the ClashOne project ecosystem. |
-| [TypeIndian](https://github.com/0053ishav/TypeIndian) | A language and typing-focused project. |
+| [TruckDesk](https://github.com/0053ishav/TruckDesk) | Android-first operations software for small truck owners, with offline-capable trip, money, and driver workflows. |
+| [Clash One](https://github.com/0053ishav/ClashOneApp) | An Android companion app for tracking Clash of Clans upgrades, progression, accounts, notifications, and widgets. |
+| [TypeIndian](https://github.com/0053ishav/TypeIndian) | A browser-based English-to-Indian-language typing and learning platform, currently supporting Hindi and Panjabi. |
 
 ## What I work with
 
 **Languages:** TypeScript, JavaScript, Python  
-**Web:** React, Next.js, Node.js, Tailwind CSS  
+**Web & mobile:** React, Next.js, React Native, Expo, Node.js, Tailwind CSS  
 **Data & infrastructure:** PostgreSQL, Supabase, MongoDB, Docker, AWS, Azure  
 **Tools:** Git, GitHub Actions, Linux, Postman
 
