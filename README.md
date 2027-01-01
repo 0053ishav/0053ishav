@@ -13,10 +13,10 @@ I build useful software products, developer tools, and web experiences — from 
 | --- | --- |
 | [Project Hub](https://github.com/0053ishav/project-hub) | A shipped project workspace for discovering and managing repositories, with GitHub integration and PHMS-powered documentation. |
 | [PHMS](https://github.com/0053ishav/phms) | An open, Git-friendly standard for structured project documentation using Markdown and YAML. |
-| [TruckDesk](https://github.com/0053ishav/TruckDesk) | Android-first operations software for small truck owners, with offline-capable trip, money, and driver workflows. |
+| [Truck Desk](https://github.com/0053ishav/TruckDesk) | Android-first operations software for small truck owners, with offline-capable trip, money, and driver workflows. |
 | [Washing Centre Manager (WCM)](https://github.com/0053ishav/washing-centre-manager) | A cloud-first, multi-tenant car wash operations app built with Expo, React Native, TypeScript, Clerk, and Supabase. |
 | [Clash One](https://github.com/0053ishav/ClashOneApp) | An Android companion app for tracking Clash of Clans upgrades, progression, accounts, notifications, and widgets. |
-| [TypeIndian](https://github.com/0053ishav/TypeIndian) | A browser-based English-to-Indian-language typing and learning platform, currently supporting Hindi and Panjabi. |
+| [Type Indian](https://github.com/0053ishav/TypeIndian) | A browser-based English-to-Indian-language typing and learning platform, currently supporting Hindi and Panjabi. |
 
 ## What I work with
 
