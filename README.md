@@ -5,7 +5,6 @@
 I build useful software products, developer tools, and web experiences — from the first architectural decision to production deployment. I care about clean engineering, practical UX, and shipping things that solve real problems.
 
 - 🌐 Portfolio: [portfolio.ishav.space](https://portfolio.ishav.space)
-- ✍️ Writing: [blogs.ishav.space](https://blogs.ishav.space)
 - 💼 Connect: [LinkedIn](https://www.linkedin.com/in/0053ishav)
 
 ## Featured work
